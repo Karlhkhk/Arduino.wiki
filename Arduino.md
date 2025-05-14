@@ -1,19 +1,24 @@
 # Arduino plaadid
 Arduino Uno
 Mikrokontrolleri arendusplaat on teie projektide keskmes, kuid tal puudub suhtlemisvõime, seega peate looma liidesed.
+![IMG_0768](https://github.com/user-attachments/assets/5bd163c7-4c2a-44bf-8315-17a8cb64cec6)
+
 # Breadboard
 Juhendavad juhtmed
+![IMG_0768](https://github.com/user-attachments/assets/ea49d2f6-c481-407d-8ac2-9f5c97255727)
 
 
 # LED-id 
 # (erinevad värvid)
+![IMG_0765](https://github.com/user-attachments/assets/668b0a23-ef7c-4358-91bc-e641c137569b)
 
-![](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.ladyada.net%2Fimages%2Farduino%2FLEDs%2FLEDrainbow.jpg&f=1&nofb=1&ipt=a24baacbdb8a159bd20c9b54f0047e1730fd1a4c7066f332517da426d2bb85c5)
+
 # Takistid 
 # (nt 220Ω, 1kΩ, 10kΩ)
+![IMG_0770](https://github.com/user-attachments/assets/a7e5690c-71a7-4873-9996-7e578cb2e0c9)
 
-![](https://imgur.com/2kpzzmd)
 # Nupud
+![IMG_0773](https://github.com/user-attachments/assets/b736b930-7dbc-4d39-82fb-36514431a961)
 
 # Potentsiomeetrid
 
@@ -34,12 +39,15 @@ Juhendavad juhtmed
 # Buzzer
 
 # LCD-ekraan (nt 16x2)
+![IMG_0771](https://github.com/user-attachments/assets/ab024f7f-8585-4516-b128-f94da2e706d2)
 
 # Mikrofon
 
 # Patareid ja patareide hoidjad
+![IMG_0772](https://github.com/user-attachments/assets/32e73d5d-29dc-49ff-9738-bae658fe967e)
 
 # Diode
+
 
 # Kondensaatorid
 
